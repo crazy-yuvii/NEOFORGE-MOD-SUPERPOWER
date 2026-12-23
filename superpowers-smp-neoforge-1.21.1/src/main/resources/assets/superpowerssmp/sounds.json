@@ -1,0 +1,38 @@
+{
+  "flight_spin": {
+    "subtitle": "subtitle.superpowerssmp.flight_spin",
+    "sounds": [ { "name": "superpowerssmp:flight_spin", "stream": false } ]
+  },
+  "flight_sonic_boom": {
+    "subtitle": "subtitle.superpowerssmp.flight_sonic_boom",
+    "sounds": [ { "name": "superpowerssmp:flight_sonic_boom", "stream": false } ]
+  },
+  "psychic_hum": {
+    "subtitle": "subtitle.superpowerssmp.psychic_hum",
+    "sounds": [ { "name": "superpowerssmp:psychic_hum", "stream": false } ]
+  },
+  "mind_control": {
+    "subtitle": "subtitle.superpowerssmp.mind_control",
+    "sounds": [ { "name": "superpowerssmp:mind_control", "stream": false } ]
+  },
+  "meteor_impact": {
+    "subtitle": "subtitle.superpowerssmp.meteor_impact",
+    "sounds": [ { "name": "superpowerssmp:meteor_impact", "stream": false } ]
+  },
+  "awakening_burst": {
+    "subtitle": "subtitle.superpowerssmp.awakening_burst",
+    "sounds": [ { "name": "superpowerssmp:awakening_burst", "stream": false } ]
+  },
+  "speed_blitz": {
+    "subtitle": "subtitle.superpowerssmp.speed_blitz",
+    "sounds": [ { "name": "superpowerssmp:speed_blitz", "stream": false } ]
+  },
+  "titan_slam": {
+    "subtitle": "subtitle.superpowerssmp.titan_slam",
+    "sounds": [ { "name": "superpowerssmp:titan_slam", "stream": false } ]
+  },
+  "phase_shift": {
+    "subtitle": "subtitle.superpowerssmp.phase_shift",
+    "sounds": [ { "name": "superpowerssmp:phase_shift", "stream": false } ]
+  }
+}

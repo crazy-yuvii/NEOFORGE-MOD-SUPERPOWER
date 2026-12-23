@@ -1,0 +1,32 @@
+{
+  "itemGroup.superpowerssmp.main": "Superpowers SMP",
+
+  "item.superpowerssmp.flight_orb": "Flight Power Core",
+  "item.superpowerssmp.speed_orb": "Speedster Power Core",
+  "item.superpowerssmp.strength_orb": "Titan Strength Core",
+  "item.superpowerssmp.elemental_orb": "Elemental Storm Core",
+  "item.superpowerssmp.phasing_orb": "Phantom Phase Core",
+  "item.superpowerssmp.jean_grey_orb": "Jean Grey Psychic Core",
+  "item.superpowerssmp.power_extractor": "Power Extractor",
+  "item.superpowerssmp.meteor_designator": "Meteor Target Designator",
+  "item.superpowerssmp.nullifier_bomb": "Power Nullifier Pulse",
+
+  "entity.superpowerssmp.falling_meteor": "Falling Meteor",
+  "entity.superpowerssmp.meteor_core": "Meteor Power Core",
+
+  "key.categories.superpowerssmp": "Superpowers SMP",
+  "key.superpowerssmp.primary": "Primary Power / Hold Spin Launch",
+  "key.superpowerssmp.secondary": "Heavy Ability / Ultimate",
+  "key.superpowerssmp.swap": "Swap Active Power",
+  "key.superpowerssmp.toggle_hud": "Hide / Show Power HUD",
+
+  "subtitle.superpowerssmp.flight_spin": "Cyclone Spin Charging",
+  "subtitle.superpowerssmp.flight_sonic_boom": "Supersonic Boom",
+  "subtitle.superpowerssmp.psychic_hum": "Psychic Sense Hum",
+  "subtitle.superpowerssmp.mind_control": "Psychic Mind Control",
+  "subtitle.superpowerssmp.meteor_impact": "Meteor Impact",
+  "subtitle.superpowerssmp.awakening_burst": "Power Awakening Burst",
+  "subtitle.superpowerssmp.speed_blitz": "Speedster Lightning Blitz",
+  "subtitle.superpowerssmp.titan_slam": "Titan Crater Slam",
+  "subtitle.superpowerssmp.phase_shift": "Phase Shift"
+}
